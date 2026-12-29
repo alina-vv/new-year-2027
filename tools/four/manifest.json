@@ -1,0 +1,562 @@
+[
+  {
+    "id": "01",
+    "answer": "Ошибка выжившего",
+    "type": "А",
+    "hint": "Учитываются только наблюдаемые успешные случаи, а не неудачные.",
+    "items": [
+      {
+        "id": "01_1",
+        "label": "Схема самолёта с пробоинами",
+        "query": "survivorship bias aircraft red dots"
+      },
+      {
+        "id": "01_2",
+        "label": "Победитель лотереи",
+        "query": "lottery winner giant cheque"
+      },
+      {
+        "id": "01_3",
+        "label": "Биография миллиардера",
+        "query": "billionaire autobiography book cover"
+      },
+      {
+        "id": "01_4",
+        "label": "Кладбище кораблей",
+        "query": "ship graveyard abandoned ships"
+      }
+    ]
+  },
+  {
+    "id": "02",
+    "answer": "Гонка вооружений",
+    "type": "А",
+    "hint": "Усиление одной стороны заставляет другую усиливаться в ответ.",
+    "items": [
+      {
+        "id": "02_1",
+        "label": "Павлины с распущенными хвостами",
+        "query": "peacocks displaying tails"
+      },
+      {
+        "id": "02_2",
+        "label": "Танк и противотанковое оружие",
+        "query": "tank anti tank missile display"
+      },
+      {
+        "id": "02_3",
+        "label": "Вирус и антивирус",
+        "query": "computer virus antivirus illustration"
+      },
+      {
+        "id": "02_4",
+        "label": "Меч и доспехи",
+        "query": "medieval sword armor museum"
+      }
+    ]
+  },
+  {
+    "id": "03",
+    "answer": "Естественный отбор",
+    "type": "А",
+    "hint": "Наследуемые признаки влияют на репродуктивный успех.",
+    "items": [
+      {
+        "id": "03_1",
+        "label": "Портрет Дарвина",
+        "query": "Charles Darwin portrait 1880"
+      },
+      {
+        "id": "03_2",
+        "label": "Классическая иллюстрация эволюции человека",
+        "query": "march of progress human evolution silhouette"
+      },
+      {
+        "id": "03_3",
+        "label": "Вьюрки с различными клювами",
+        "query": "Darwin finches beaks drawing"
+      },
+      {
+        "id": "03_4",
+        "label": "Светлая и тёмная бабочки на коре",
+        "query": "peppered moth typica carbonaria bark"
+      }
+    ]
+  },
+  {
+    "id": "04",
+    "answer": "Разделение труда",
+    "type": "А",
+    "hint": "Участники выполняют разные функции в общем процессе.",
+    "items": [
+      {
+        "id": "04_1",
+        "label": "Муравейник в разрезе",
+        "query": "ant nest cross section illustration"
+      },
+      {
+        "id": "04_2",
+        "label": "Симфонический оркестр",
+        "query": "symphony orchestra concert musicians"
+      },
+      {
+        "id": "04_3",
+        "label": "Автомобильный конвейер",
+        "query": "automobile assembly line factory"
+      },
+      {
+        "id": "04_4",
+        "label": "Бригада хирургов",
+        "query": "surgical team operating room"
+      }
+    ]
+  },
+  {
+    "id": "05",
+    "answer": "Точка невозврата",
+    "type": "А",
+    "hint": "После некоторого рубежа вернуться к прежнему состоянию нельзя.",
+    "items": [
+      {
+        "id": "05_1",
+        "label": "Чёрная дыра",
+        "query": "black hole event horizon image"
+      },
+      {
+        "id": "05_2",
+        "label": "Сожжённый мост",
+        "query": "burned bridge ruins"
+      },
+      {
+        "id": "05_3",
+        "label": "Разбитое яйцо",
+        "query": "broken raw egg shell"
+      },
+      {
+        "id": "05_4",
+        "label": "Лодка у края водопада",
+        "query": "boat waterfall edge"
+      }
+    ]
+  },
+  {
+    "id": "06",
+    "answer": "Узкое место",
+    "type": "А",
+    "hint": "Один участок ограничивает производительность всей системы.",
+    "items": [
+      {
+        "id": "06_1",
+        "label": "Песочные часы",
+        "query": "hourglass sand"
+      },
+      {
+        "id": "06_2",
+        "label": "Сужение дороги",
+        "query": "roadworks lane merge traffic"
+      },
+      {
+        "id": "06_3",
+        "label": "Очередь перед кассой",
+        "query": "supermarket checkout queue"
+      },
+      {
+        "id": "06_4",
+        "label": "Воронка с жидкостью",
+        "query": "funnel pouring liquid"
+      }
+    ]
+  },
+  {
+    "id": "07",
+    "answer": "Обратная связь",
+    "type": "Б",
+    "hint": "1 и 3 — первое слово; 2 и 4 — второе.",
+    "items": [
+      {
+        "id": "07_1",
+        "label": "Бумеранг",
+        "query": "wooden boomerang"
+      },
+      {
+        "id": "07_2",
+        "label": "Спутниковая антенна",
+        "query": "satellite dish antenna"
+      },
+      {
+        "id": "07_3",
+        "label": "Автомобиль задним ходом",
+        "query": "car reversing parking"
+      },
+      {
+        "id": "07_4",
+        "label": "Звенья цепи",
+        "query": "interlinked chain links"
+      }
+    ]
+  },
+  {
+    "id": "08",
+    "answer": "Свободное падение",
+    "type": "Б",
+    "hint": "1 и 3 — первое слово; 2 и 4 — второе.",
+    "items": [
+      {
+        "id": "08_1",
+        "label": "Открытая клетка",
+        "query": "open empty bird cage"
+      },
+      {
+        "id": "08_2",
+        "label": "Обвал биржевого графика",
+        "query": "stock market crash chart"
+      },
+      {
+        "id": "08_3",
+        "label": "Пустое кресло кинотеатра",
+        "query": "empty cinema seat"
+      },
+      {
+        "id": "08_4",
+        "label": "Падающий метеорит",
+        "query": "meteor fireball night sky"
+      }
+    ]
+  },
+  {
+    "id": "09",
+    "answer": "Золотое сечение",
+    "type": "Б",
+    "hint": "1 и 3 — первое слово; 2 и 4 — второе.",
+    "items": [
+      {
+        "id": "09_1",
+        "label": "Золотой зуб",
+        "query": "gold dental crown tooth"
+      },
+      {
+        "id": "09_2",
+        "label": "Поперечный срез кабеля",
+        "query": "cable cross section copper"
+      },
+      {
+        "id": "09_3",
+        "label": "Олимпийская золотая медаль",
+        "query": "Olympic gold medal"
+      },
+      {
+        "id": "09_4",
+        "label": "Спил дерева",
+        "query": "tree trunk cross section rings"
+      }
+    ]
+  },
+  {
+    "id": "10",
+    "answer": "Искусственный отбор",
+    "type": "Б",
+    "hint": "1 и 3 — первое слово; 2 и 4 — второе.",
+    "items": [
+      {
+        "id": "10_1",
+        "label": "Протез руки",
+        "query": "prosthetic hand arm"
+      },
+      {
+        "id": "10_2",
+        "label": "Просеивание через сито",
+        "query": "sifting flour sieve"
+      },
+      {
+        "id": "10_3",
+        "label": "Пластмассовые цветы",
+        "query": "artificial plastic flowers"
+      },
+      {
+        "id": "10_4",
+        "label": "Кастинг моделей",
+        "query": "fashion model casting audition"
+      }
+    ]
+  },
+  {
+    "id": "11",
+    "answer": "Цепная реакция",
+    "type": "Б",
+    "hint": "1 и 3 — первое слово; 2 и 4 — второе.",
+    "items": [
+      {
+        "id": "11_1",
+        "label": "Велосипедный привод",
+        "query": "bicycle chain drivetrain"
+      },
+      {
+        "id": "11_2",
+        "label": "Аллергическая сыпь",
+        "query": "urticaria allergic rash arm"
+      },
+      {
+        "id": "11_3",
+        "label": "Якорная цепь",
+        "query": "ship anchor chain"
+      },
+      {
+        "id": "11_4",
+        "label": "Химический эксперимент",
+        "query": "chemical reaction laboratory test tubes"
+      }
+    ]
+  },
+  {
+    "id": "12",
+    "answer": "Мёртвая точка",
+    "type": "Б",
+    "hint": "1 и 3 — первое слово; 2 и 4 — второе.",
+    "items": [
+      {
+        "id": "12_1",
+        "label": "Засохшее растение",
+        "query": "dead wilted potted plant"
+      },
+      {
+        "id": "12_2",
+        "label": "Точка на географической карте",
+        "query": "map red location pin"
+      },
+      {
+        "id": "12_3",
+        "label": "Разряженная батарейка",
+        "query": "empty battery indicator"
+      },
+      {
+        "id": "12_4",
+        "label": "Точка в конце предложения",
+        "query": "full stop punctuation sentence"
+      }
+    ]
+  },
+  {
+    "id": "13",
+    "answer": "Белый шум",
+    "type": "Б",
+    "hint": "1 и 3 — первое слово; 2 и 4 — второе.",
+    "items": [
+      {
+        "id": "13_1",
+        "label": "Стакан молока",
+        "query": "glass of milk"
+      },
+      {
+        "id": "13_2",
+        "label": "Отбойный молоток",
+        "query": "worker jackhammer"
+      },
+      {
+        "id": "13_3",
+        "label": "Заснеженное поле",
+        "query": "snow covered field winter"
+      },
+      {
+        "id": "13_4",
+        "label": "Толпа кричащих людей",
+        "query": "cheering crowd stadium"
+      }
+    ]
+  },
+  {
+    "id": "14",
+    "answer": "Плавающий курс",
+    "type": "Б",
+    "hint": "1 и 3 — первое слово; 2 и 4 — второе.",
+    "items": [
+      {
+        "id": "14_1",
+        "label": "Поплавок",
+        "query": "fishing float water"
+      },
+      {
+        "id": "14_2",
+        "label": "Корабельный компас",
+        "query": "marine compass ship"
+      },
+      {
+        "id": "14_3",
+        "label": "Пловец в бассейне",
+        "query": "swimmer freestyle swimming pool"
+      },
+      {
+        "id": "14_4",
+        "label": "Табло обмена валют",
+        "query": "currency exchange rate board"
+      }
+    ]
+  },
+  {
+    "id": "15",
+    "answer": "Побочный эффект",
+    "type": "Б",
+    "hint": "1 и 3 — первое слово; 2 и 4 — второе.",
+    "items": [
+      {
+        "id": "15_1",
+        "label": "Боковое зеркало автомобиля",
+        "query": "car side mirror"
+      },
+      {
+        "id": "15_2",
+        "label": "Театральная дымовая машина",
+        "query": "stage fog machine smoke"
+      },
+      {
+        "id": "15_3",
+        "label": "Боковая ветка железной дороги",
+        "query": "railway siding tracks"
+      },
+      {
+        "id": "15_4",
+        "label": "Фото с необычным светофильтром",
+        "query": "photography color filter effect"
+      }
+    ]
+  },
+  {
+    "id": "16",
+    "answer": "Двойные стандарты",
+    "type": "Б",
+    "hint": "1 и 3 — первое слово; 2 и 4 — второе.",
+    "items": [
+      {
+        "id": "16_1",
+        "label": "Близнецы",
+        "query": "identical twins portrait"
+      },
+      {
+        "id": "16_2",
+        "label": "Эталонная гиря",
+        "query": "standard calibration weight"
+      },
+      {
+        "id": "16_3",
+        "label": "Яйцо с двумя желтками",
+        "query": "double yolk egg"
+      },
+      {
+        "id": "16_4",
+        "label": "Документ ISO",
+        "query": "ISO standard document"
+      }
+    ]
+  },
+  {
+    "id": "17",
+    "answer": "Сухой остаток",
+    "type": "Б",
+    "hint": "1 и 3 — первое слово; 2 и 4 — второе.",
+    "items": [
+      {
+        "id": "17_1",
+        "label": "Потрескавшаяся земля",
+        "query": "dry cracked soil drought"
+      },
+      {
+        "id": "17_2",
+        "label": "Недоеденный кусок пиццы",
+        "query": "leftover pizza slice plate"
+      },
+      {
+        "id": "17_3",
+        "label": "Высушенное бельё",
+        "query": "laundry drying clothesline"
+      },
+      {
+        "id": "17_4",
+        "label": "Деление с остатком",
+        "query": "division remainder arithmetic"
+      }
+    ]
+  },
+  {
+    "id": "18",
+    "answer": "Ложный след",
+    "type": "Б",
+    "hint": "1 и 3 — первое слово; 2 и 4 — второе.",
+    "items": [
+      {
+        "id": "18_1",
+        "label": "Фальшивая банкнота",
+        "query": "counterfeit banknote"
+      },
+      {
+        "id": "18_2",
+        "label": "Отпечаток пальца",
+        "query": "fingerprint impression"
+      },
+      {
+        "id": "18_3",
+        "label": "Накладные усы",
+        "query": "fake moustache costume"
+      },
+      {
+        "id": "18_4",
+        "label": "Следы лап на снегу",
+        "query": "animal paw prints snow"
+      }
+    ]
+  },
+  {
+    "id": "19",
+    "answer": "Кредит доверия",
+    "type": "Б",
+    "hint": "1 и 3 — первое слово; 2 и 4 — второе.",
+    "items": [
+      {
+        "id": "19_1",
+        "label": "Банковская карта",
+        "query": "credit card payment"
+      },
+      {
+        "id": "19_2",
+        "label": "Падение назад в руки товарищей",
+        "query": "trust fall team building"
+      },
+      {
+        "id": "19_3",
+        "label": "Подписание кредитного договора",
+        "query": "signing loan agreement"
+      },
+      {
+        "id": "19_4",
+        "label": "Передача ключей от квартиры",
+        "query": "handing house keys person"
+      }
+    ]
+  },
+  {
+    "id": "20",
+    "answer": "Скользящий график",
+    "type": "Б",
+    "hint": "1 и 3 — первое слово; 2 и 4 — второе.",
+    "items": [
+      {
+        "id": "20_1",
+        "label": "Фигурист на льду",
+        "query": "figure skater ice skating"
+      },
+      {
+        "id": "20_2",
+        "label": "График математической функции",
+        "query": "mathematical function graph"
+      },
+      {
+        "id": "20_3",
+        "label": "Раздвижная дверь",
+        "query": "sliding door"
+      },
+      {
+        "id": "20_4",
+        "label": "Расписание рабочих смен",
+        "query": "work shift schedule roster"
+      }
+    ]
+  }
+]
