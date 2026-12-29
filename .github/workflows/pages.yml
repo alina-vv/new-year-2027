@@ -2,7 +2,7 @@ name: Build and deploy Pages
 on:
   push:
     branches: [main]
-    paths: ['index.html', 'style.css', 'app.js', 'build.py', 'content/**', 'assets/**', '.github/workflows/pages.yml']
+    paths: ['index.html', 'style.css', 'app.js', 'build.py', 'make_macro.py', 'content/**', 'assets/**', '.github/workflows/pages.yml']
   workflow_dispatch:
 permissions:
   contents: read
@@ -19,7 +19,12 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.x'
+      - run: python -m pip install Pillow
       - run: python build.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: macro-preview
+          path: preview/
       - uses: actions/upload-artifact@v4
         with:
           name: auction-offline
