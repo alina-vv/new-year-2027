@@ -1,0 +1,2 @@
+const BANKS = {};
+const VISUALS = {};
