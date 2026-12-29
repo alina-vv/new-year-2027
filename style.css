@@ -5,3 +5,6 @@
 /* v2: крупные карточки внутри разделов */
 @media(orientation:landscape){.subgrid{align-content:stretch;grid-template-rows:repeat(2,minmax(0,1fr));gap:clamp(10px,1.3vw,24px)}.subgrid.three{grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:minmax(0,1fr)}}
 .subgrid button.tile{flex-direction:column;justify-content:center;align-items:center;text-align:center;gap:.35em;padding:.6em}.subgrid button.tile .symbol{font-size:clamp(30px,5.5vw,100px);width:auto;line-height:1;color:var(--gold)}.subgrid button.tile h3{font-size:clamp(20px,2.5vw,48px);text-wrap:balance}.subgrid button.tile small{font-size:.75em;margin:0}.lotgrid{grid-template-columns:repeat(6,minmax(0,1fr))}@media(orientation:portrait){.lotgrid{grid-template-columns:repeat(3,minmax(0,1fr))}.subgrid button.tile{min-height:120px}}@media(max-height:460px) and (orientation:landscape){.subgrid button.tile .symbol{font-size:28px}.subgrid button.tile h3{font-size:17px}.subgrid button.tile small{font-size:10px}.subgrid{gap:5px}}
+
+/* Five laboratory games: two rows on a wide screen. */
+@media (orientation:landscape){.subgrid.five{grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:repeat(2,minmax(0,1fr))}}
