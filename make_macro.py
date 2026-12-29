@@ -19,12 +19,12 @@ CONFIG = [
  ("11_teabag", None, .17, .43),
  ("12_bulb", None, .19, .48),
  ("13_cards", None, .18, .45),
- ("14_cork", None, .19, .48),
+ ("14_cork", None, .11, .26),
  ("15_cd_alt", (.76,.32), .18, .49),
  ("16_salt", None, .21, .52),
  ("17_sd", None, .19, .48),
  ("18_toilet_paper", None, .17, .45),
- ("19_bike_tire", (.40,.43), .18, .47),
+ ("19_bike_tire", (.40,.43), .10, .24),
  ("20_metal_sponge", None, .19, .48),
 ]
 
