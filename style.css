@@ -50,3 +50,17 @@
 .draw-board{width:min(100%,650px);height:clamp(125px,44vh,480px);display:grid;place-items:center;border:1px solid #b69a64;border-radius:5px;background:#172c23;padding:10px;color:var(--muted);text-align:center;line-height:1.5;font-size:clamp(14px,min(1.7vw,3vh),28px)}
 .draw-board.shown{background:#f1e7cf;color:#26352b}.draw-board svg{width:100%;height:100%;min-height:0;display:block}.olymp-draw-stage .timed-copy{gap:clamp(4px,1vh,12px)}.timed-copy .sync-topic{font-size:clamp(34px,min(6vw,11vh),108px);color:var(--accent);max-width:95%}
 @media(orientation:portrait){.draw-board{height:clamp(160px,33vh,400px)}}
+
+/* Compact, offline-rendered two-tone QR; 4-module quiet zone is inside the SVG. */
+.phone-start{grid-template-columns:minmax(0,1.35fr) minmax(0,1fr) minmax(0,1fr);gap:clamp(7px,1.4vw,25px)}
+.phone-start .timed-copy .rules{font-size:clamp(16px,min(1.85vw,3.3vh),34px)}
+.phone-start .timed-clock .timer{font-size:clamp(42px,min(7.5vw,15vh),150px)}
+.phone-qr-panel{min-width:0;display:flex;flex-direction:column;align-items:center;gap:clamp(3px,.7vh,10px);text-align:center}
+.phone-qr-panel .muted{font-size:clamp(11px,min(1.3vw,2.2vh),22px)}
+button.phone-qr-hit{padding:0;border:0;background:transparent;line-height:0;width:min(100%,37vh,360px);border-radius:3px}
+.phone-qr{display:block;width:100%;height:auto;aspect-ratio:1;flex-shrink:0}
+.phone-qr-panel .quiet{font-size:.7em;padding:.25em .5em}
+.phone-qr-full{gap:clamp(5px,1vh,14px);overflow:auto;justify-content:center}
+.phone-qr-full .phone-qr{width:min(82vw,62vh,650px);max-height:100%;height:auto;flex:0 1 auto;min-height:0}
+.phone-qr-full .muted{text-align:center;font-size:clamp(13px,min(1.65vw,2.5vh),24px)}
+@media(orientation:portrait){.phone-start{display:flex;flex-direction:column}.phone-qr-panel{width:100%}button.phone-qr-hit{width:min(70vw,290px)}.phone-start .timed-clock .timer{font-size:clamp(65px,17vw,150px)}}
