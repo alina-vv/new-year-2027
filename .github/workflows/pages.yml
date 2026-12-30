@@ -2,7 +2,7 @@ name: Build and deploy Pages
 on:
   push:
     branches: [main]
-    paths: ['index.html', 'style.css', 'app.js', 'build.py', 'make_macro.py', 'content/**', 'assets/**', '.github/workflows/pages.yml']
+    paths: ['index.html', 'style.css', 'app.js', 'build.py', 'make_macro.py', 'make_four.py', 'tools/four/manifest.json', 'content/**', 'assets/**', '.github/workflows/pages.yml']
   workflow_dispatch:
 permissions:
   contents: read

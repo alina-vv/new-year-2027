@@ -8,3 +8,14 @@
 
 /* Five laboratory games: two rows on a wide screen. */
 @media (orientation:landscape){.subgrid.five{grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:repeat(2,minmax(0,1fr))}}
+
+/* Four-picture phrase bank */
+.four-stage .visual{min-height:0}
+.visual .four-grid{aspect-ratio:4/3;max-width:100%;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(2,minmax(0,1fr))}
+.four-cell{position:relative;min-height:0;min-width:0;overflow:hidden;border:1px solid #b69a64;border-radius:4px;background:#0d1c17}
+.visual .four-cell img{width:100%;height:100%;object-fit:contain;border:0;border-radius:0;background:#0d1c17}
+.four-num{position:absolute;top:3px;left:3px;background:#15251eee;color:#f3d395;border:1px solid #b69a64;border-radius:50%;font-size:clamp(12px,1.4vw,22px);width:1.55em;height:1.55em;display:grid;place-items:center;line-height:1}
+.four-hint{flex-shrink:0;text-align:center;color:#f3d395;font-size:clamp(15px,1.6vw,27px);padding:.25em .5em}
+.four-answer small{font-size:clamp(12px,1.15vw,20px);line-height:1.15}
+.four-credits{font-family:var(--sans);font-size:clamp(10px,.9vw,15px);color:var(--muted);max-height:6em;overflow:auto}
+.four-credits a{color:inherit}
