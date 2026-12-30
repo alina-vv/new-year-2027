@@ -64,3 +64,8 @@ button.phone-qr-hit{padding:0;border:0;background:transparent;line-height:0;widt
 .phone-qr-full .phone-qr{width:min(82vw,62vh,650px);max-height:100%;height:auto;flex:0 1 auto;min-height:0}
 .phone-qr-full .muted{text-align:center;font-size:clamp(13px,min(1.65vw,2.5vh),24px)}
 @media(orientation:portrait){.phone-start{display:flex;flex-direction:column}.phone-qr-panel{width:100%}button.phone-qr-hit{width:min(70vw,290px)}.phone-start .timed-clock .timer{font-size:clamp(65px,17vw,150px)}}
+
+/* Gold-dot QR inspired by jewellery and art-deco engraving. */
+.phone-qr.qr-gold{border-radius:clamp(7px,1.1vw,16px);box-shadow:0 4px 18px #07140f44}
+.phone-qr.qr-scan{border-radius:0;box-shadow:none}
+button.phone-qr-hit{width:min(100%,41vh,390px)}
