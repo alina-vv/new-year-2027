@@ -69,3 +69,9 @@ button.phone-qr-hit{padding:0;border:0;background:transparent;line-height:0;widt
 .phone-qr.qr-gold{border-radius:clamp(7px,1.1vw,16px);box-shadow:0 4px 18px #07140f44}
 .phone-qr.qr-scan{border-radius:0;box-shadow:none}
 button.phone-qr-hit{width:min(100%,41vh,390px)}
+
+/* TV directional focus, intentionally visible even on browsers without :focus-visible. */
+.remote-mode .frame button:focus,.remote-mode .frame input:focus,.remote-mode .frame select:focus,.remote-mode .frame a:focus,.remote-mode .frame summary:focus{outline:3px solid #ffe1a0!important;outline-offset:3px;box-shadow:0 0 0 6px #a47d4370,0 0 20px #e7bb6c66!important;position:relative;z-index:2}
+.remote-mode .frame button.tile:focus,.remote-mode .frame button.lotcell:focus{outline-offset:-4px;background:linear-gradient(135deg,#53684a,#34483a);border-color:#f3d395}
+#remote[aria-pressed=true]{color:#f3d395;border-color:#a58b59}
+@media(max-width:480px){header nav{gap:1px}header nav button{padding:.35em .4em}.brand{letter-spacing:.04em}}
