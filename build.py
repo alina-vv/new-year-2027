@@ -18,3 +18,8 @@ dist.mkdir(exist_ok=True)
 for name in ["index.html", "auction_2027.html"]:
     (dist / name).write_text(h, encoding="utf-8")
 print("Built dist/index.html and dist/auction_2027.html")
+
+phone = (root / "phone.html").read_text(encoding="utf-8")
+phone = re.sub(r'<script src="([^"<>]+)"></script>', inline, phone)
+(dist / "phone.html").write_text(phone, encoding="utf-8")
+print("Built dist/phone.html (standalone secret phrases)")
