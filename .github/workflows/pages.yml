@@ -2,7 +2,7 @@ name: Build and deploy Pages
 on:
   push:
     branches: [main]
-    paths: ['index.html', 'phone.html', 'style.css', 'app.js', 'build.py', 'make_macro.py', 'make_four.py', 'make_proverbs.py', 'tools/four/manifest.json', 'content/**', 'assets/**', '.github/workflows/pages.yml']
+    paths: ['index.html', 'phone.html', 'style.css', 'app.js', 'build.py', 'build-tv.cjs', 'tv-compat.css', 'tv-check.html', 'make_macro.py', 'make_four.py', 'make_proverbs.py', 'tools/four/manifest.json', 'content/**', 'assets/**', '.github/workflows/pages.yml']
   workflow_dispatch:
 permissions:
   contents: read
@@ -21,6 +21,11 @@ jobs:
           python-version: '3.x'
       - run: python -m pip install Pillow
       - run: python build.py
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-save --no-package-lock @babel/core@7.26.0 @babel/preset-env@7.26.0 core-js-bundle@3.39.0 acorn@8.14.0
+      - run: node build-tv.cjs
       - uses: actions/upload-artifact@v4
         with:
           name: macro-preview
